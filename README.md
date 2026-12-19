@@ -185,7 +185,7 @@ Issues follow a structured lifecycle:
 | **Type** | `bug`, `enhancement`, `feedback`, `documentation`, `question` | Category of the issue |
 | **Priority** | `priority:critical`, `priority:high`, `priority:medium`, `priority:low` | Severity and urgency |
 | **Verification** | `tester-verified`, `needs-reproduction` | QA and reproduction status |
-| **Component Area** | `area:core-engine`, `area:cli`, `area:desktop-gui`, `area:mobile`, `area:shell-integration`, `area:packaging-install` | Affected subsystem |
+| **Component Area** | `area:core-engine`, `area:cli`, `area:desktop-gui`, `area:mobile`, `area:shell-integration`, `area:packaging-install`, `area:licensing`, `area:archive-signing` | Affected subsystem |
 
 ### Security & Privacy
 

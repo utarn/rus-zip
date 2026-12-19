@@ -17,8 +17,10 @@ body:
         - "area:cli (Command-line interface, flags, JSON output)"
         - "area:desktop-gui (Avalonia desktop application, archive browser, wizard)"
         - "area:mobile (Android or iOS mobile application)"
-        - "area:shell-integration (Windows Explorer preview handler, thumbnails, context menus)"
+        - "area:shell-integration (Explorer preview/thumbnails/context menus, Finder Quick Look/thumbnails/context menus)"
         - "area:packaging-install (Installer, WinGet, Homebrew, Flatpak, Snap, updates)"
+        - "area:licensing (License tokens, Token Store, license dialogs, revocation, mobile purchases)"
+        - "area:archive-signing (Archive authenticity signatures: keygen, sign, verify, trust)"
     validations:
       required: true
   - type: textarea
